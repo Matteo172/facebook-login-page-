@@ -1,0 +1,144 @@
+body{
+    margin:0;
+    background-color:rgb(190, 197, 209);
+    
+}
+
+.logo-container{
+    text-align: center;
+    position: relative;
+    z-index: 999;
+}
+
+.facebook-logo{
+    width:300px;
+    padding:10px 10px 5px 10px;
+}
+
+.fb-quote{
+    font-size: 20px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    margin: 0;
+    white-space: pre-line;
+}
+
+.login-container{
+    margin: 25px auto;
+    height: 350px;
+    width: 400px;
+    background-color: white;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.438);
+    border-radius: 10px;
+    position: relative;
+    z-index: 999;
+    
+}
+
+.user-interact{
+    padding:25px;
+
+}
+
+
+input{
+    margin-bottom: 10px;
+    border-radius: 5px;
+    border: 1px solid rgb(168, 168, 168);
+    width: 91%;
+    font-size: 18px;
+    padding: 15px;
+}
+
+.input:active{
+    border: 1px solid rgba(7, 7, 7, 0.459);
+}
+
+.log-in{
+    border:none;
+    background-color: blue;
+    border-radius: 5px;
+    margin-top: 10px;
+    margin-bottom: 20px;
+    width: 100%;
+    font-size: 18px;
+    padding: 14px;
+    font-family: sans-serif;
+    font-weight: 600;
+    color: white;
+}
+
+.log-in:hover{
+    cursor: pointer;
+}
+
+.forgot{
+    text-decoration: none;
+    position: relative;
+    left: 115px;
+    text-align: center;
+
+}
+
+.forgot:hover{
+    text-decoration: underline;
+}
+
+
+
+.line{
+    color: rgb(173, 173, 173);
+}
+
+p{
+    margin-top: 0;
+    margin-bottom: 10px;
+}
+
+.create-acc{
+    border: none;
+    background-color: rgb(67, 182, 39);
+    color: white;
+    border-radius: 10px;
+    position: relative;
+    width: 200px;
+    height: 50px;
+    left: 21%;
+    font-family: Arial;
+    font-weight: 800;
+    font-size: 15px;
+}
+
+.create-acc:hover{
+    cursor: pointer;
+}
+
+.page-creation{
+    text-align: center;
+    font-family: Arial;
+}
+
+.create-a-page{
+    border: none;
+    background-color: transparent;
+    font-family: Arial;
+    font-size: 15px;
+    font-weight: bolder;
+    
+}
+
+.create-a-page:hover{
+    cursor: pointer;
+    text-decoration: underline;
+}
+
+
+
+
+footer{
+    height: 110px;
+    width: 100%;
+    background-color: rgb(231, 231, 231);
+    position: absolute;
+    bottom: 0;
+    
+}
